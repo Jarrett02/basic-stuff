@@ -1,0 +1,124 @@
+[
+  {
+    "name": "fairfax",
+    "path": "Fairfax County VA/parcels.parquet",
+    "id": "parcel_id",
+    "epsg": 26918,
+    "crs": null,
+    "gsd": 0.0762,
+    "raleigh_filter": false,
+    "services": [
+      {
+        "year": 2023,
+        "url": "https://www.fairfaxcounty.gov/gisimagery/rest/services/AerialPhotography/2023AerialPhotography3inch/ImageServer"
+      },
+      {
+        "year": 2026,
+        "url": "https://www.fairfaxcounty.gov/gisimagery/rest/services/AerialPhotography/2026AerialPhotography3inch/ImageServer"
+      }
+    ]
+  },
+  {
+    "name": "snohomish",
+    "path": "Snohomish County WA/parcels.parquet",
+    "id": "parcel_id",
+    "epsg": 26910,
+    "crs": null,
+    "gsd": 0.15,
+    "raleigh_filter": false,
+    "services": [
+      {
+        "year": 2020,
+        "url": "https://gis.snoco.org/img/rest/services/Imagery/Aerial_2020/ImageServer"
+      },
+      {
+        "year": 2024,
+        "url": "https://gis.snoco.org/img/rest/services/Imagery/Aerial_2024/ImageServer"
+      }
+    ]
+  },
+  {
+    "name": "marietta",
+    "path": "Marietta GA/parcels.parquet",
+    "id": "parcel_id",
+    "epsg": 26916,
+    "crs": null,
+    "gsd": 0.15,
+    "raleigh_filter": false,
+    "services": [
+      {
+        "year": 2020,
+        "url": "https://secure.mariettaga.gov/imageserver/rest/services/Imagery/2020_Aerial_Imagery/ImageServer"
+      },
+      {
+        "year": 2025,
+        "url": "https://secure.mariettaga.gov/imageserver/rest/services/Imagery/2025_Aerial_Imagery/ImageServer"
+      }
+    ]
+  },
+  {
+    "name": "mecklenburg",
+    "path": "Mecklenburg/School_Parcels_CMS_Parcels_py.parquet",
+    "id": "cms_pid",
+    "epsg": 3857,
+    "crs": "EPSG:2264",
+    "gsd": 0.15,
+    "raleigh_filter": false,
+    "services": [
+      {
+        "year": 2022,
+        "url": "https://meckaerial.mecklenburgcountync.gov/server/rest/services/aerial2022/MapServer"
+      },
+      {
+        "year": 2025,
+        "url": "https://meckaerial.mecklenburgcountync.gov/server/rest/services/aerial2025/MapServer"
+      }
+    ]
+  },
+  {
+    "name": "marion",
+    "path": "Marion County IN/Parcels_Parcels.parquet",
+    "id": "PARCEL_C",
+    "epsg": 3857,
+    "crs": "EPSG:2965",
+    "gsd": 0.3,
+    "raleigh_filter": false,
+    "services": [
+      {
+        "year": 2021,
+        "url": "https://di-ingov.img.arcgis.com/arcgis/rest/services/DynamicWebMercator/Indiana_2021_Imagery/ImageServer",
+        "params": {
+          "bandIds": "0,1,2",
+          "pixelType": "U8"
+        }
+      },
+      {
+        "year": 2025,
+        "url": "https://di-ingov.img.arcgis.com/arcgis/rest/services/DynamicWebMercator/Indiana_2025_Imagery/ImageServer",
+        "params": {
+          "bandIds": "0,1,2",
+          "pixelType": "U8"
+        }
+      }
+    ]
+  },
+  {
+    "name": "wake",
+    "path": "Wake County/Property_Property.parquet",
+    "id": "PIN_NUM",
+    "epsg": 3857,
+    "crs": "EPSG:2264",
+    "gsd": 0.15,
+    "raleigh_filter": true,
+    "services": [
+      {
+        "year": 2023,
+        "url": "https://maps.raleighnc.gov/images/rest/services/Orthos2023/ImageServer"
+      },
+      {
+        "year": 2025,
+        "url": "https://maps.raleighnc.gov/images/rest/services/tiled/Images2025_tiled/ImageServer"
+      }
+    ]
+  }
+]
